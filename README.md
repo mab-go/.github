@@ -22,7 +22,7 @@ a lot of characters), but the work here is real.
     <tr>
       <td>
         <a href="https://github.com/mab-go/xmind-mcp">xmind-mcp</a><br><br>
-        <em>MCP server for reading and writing XMind mind map files</em>
+        <em>Unofficial MCP server for reading and writing XMind mind map files</em>
       </td>
       <td><a href="https://github.com/mab-go/xmind-mcp/actions"><img src="https://img.shields.io/github/check-runs/mab-go/xmind-mcp/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
       <td><a href="https://github.com/mab-go/xmind-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/xmind-mcp?style=flat" alt="Last Commit" /></a></td>
