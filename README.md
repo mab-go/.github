@@ -31,7 +31,7 @@ a lot of characters), but the work here is real.
     <tr>
       <td>
         <a href="https://github.com/mab-go/sheets-mcp">sheets-mcp</a><br><br>
-        <em>MCP server for Google Sheets; responses optimized using TOON (Token-Oriented Object Notation)</em>
+        <em>Unofficial MCP server for Google Sheets; responses optimized using TOON (Token-Oriented Object Notation)</em>
       </td>
       <td><a href="https://github.com/mab-go/sheets-mcp/actions"><img src="https://img.shields.io/github/check-runs/mab-go/sheets-mcp/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
       <td><a href="https://github.com/mab-go/sheets-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/sheets-mcp?style=flat" alt="Last Commit" /></a></td>
