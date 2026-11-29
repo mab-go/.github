@@ -70,7 +70,7 @@ a lot of characters), but the work here is real.
         <em>Toolkit for working with NMEA data streams (in progress)</em>
       </td>
       <td><a href="https://github.com/mab-go/nmea/actions"><img src="https://img.shields.io/github/check-runs/mab-go/nmea/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/nmea/commits/master"><img src="https://img.shields.io/github/last-commit/mab-go/nmea?style=flat" alt="Last Commit" /></a></td>
+      <td><a href="https://github.com/mab-go/nmea/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/nmea?style=flat" alt="Last Commit" /></a></td>
       <td><a href="https://github.com/mab-go/nmea/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/nmea?style=flat" alt="License" /></a></td>
     </tr>
     <tr>
@@ -80,7 +80,7 @@ a lot of characters), but the work here is real.
       </td>
       <td>—</td>
       <td><a href="https://github.com/mab-go/opt/commits/master"><img src="https://img.shields.io/badge/last_commit-archived-white?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/opt/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/opt?style=flat" alt="License" /></a></td>
+      <td><a href="https://github.com/mab-go/opt/blob/master/LICENSE"><img src="https://img.shields.io/github/license/mab-go/opt?style=flat" alt="License" /></a></td>
     </tr>
   </tbody>
 </table>
