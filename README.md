@@ -67,7 +67,7 @@ a lot of characters), but the work here is real.
     <tr>
       <td>
         <a href="https://github.com/mab-go/nmea">nmea</a><br><br>
-        <em>Toolkit for working with NMEA data streams (in progress)<em>
+        <em>Toolkit for working with NMEA data streams (in progress)</em>
       </td>
       <td><a href="https://github.com/mab-go/nmea/actions"><img src="https://img.shields.io/github/check-runs/mab-go/nmea/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
       <td><a href="https://github.com/mab-go/nmea/commits/master"><img src="https://img.shields.io/github/last-commit/mab-go/nmea?style=flat" alt="Last Commit" /></a></td>
