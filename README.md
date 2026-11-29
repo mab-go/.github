@@ -57,6 +57,15 @@ a lot of characters), but the work here is real.
     </tr>
     <tr>
       <td>
+        <a href="https://github.com/mab-go/logging">logging</a><br><br>
+        <em>Structured logging built on Go's slog, with typed events for stable, filterable record identifiers (zero dependencies)</em>
+      </td>
+      <td><a href="https://github.com/mab-go/logging/actions"><img src="https://img.shields.io/github/check-runs/mab-go/logging/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
+      <td><a href="https://github.com/mab-go/logging/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/logging?style=flat" alt="Last Commit" /></a></td>
+      <td><a href="https://github.com/mab-go/logging/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/logging?style=flat" alt="License" /></a></td>
+    </tr>
+    <tr>
+      <td>
         <a href="https://github.com/mab-go/nmea">nmea</a><br><br>
         <em>Toolkit for working with NMEA data streams (in progress)<em>
       </td>
