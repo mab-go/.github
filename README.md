@@ -46,7 +46,8 @@ a lot of characters), but the work here is real.
       <td><a href="https://github.com/mab-go/trello-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/trello-mcp?style=flat" alt="Last Commit" /></a></td>
       <td><a href="https://github.com/mab-go/trello-mcp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/trello-mcp?style=flat" alt="License" /></a></td>
     </tr>
-    <td>
+    <tr>
+      <td>
         <a href="https://github.com/mab-go/golem">golem</a><br><br>
         <em>Autonomous AI agent (powered by Claude) that plays Minecraft as a genuine co-op survival partner</em>
       </td>
