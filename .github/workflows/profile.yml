@@ -1,0 +1,87 @@
+name: Profile
+
+# Checks every change, and each day brings the register up to date from GitHub,
+# rewrites it into the README, and commits only if something changed.
+#
+# A new repository joins the register at once, but not the README's table until its line
+# on what it is for is written: until then the daily run commits the rest, then fails,
+# naming it. Run make fetch, write the line in profile/register.json, run make profile,
+# and push.
+#
+# GitHub turns off a public repository's schedule after 60 days without activity, and a
+# quiet month for the organization is a quiet month here too. So each daily run
+# re-enables this workflow through GitHub's API, which keeps the schedule on, in a job of
+# its own that runs even when a check fails. If it is ever off, turn it back on from the
+# Actions tab, or with gh workflow enable profile.yml.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One run at a time on a branch, so two redraws never race to push. A newer push to a
+# pull request cancels the older check; a redraw on main runs to the end.
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - name: Install tools
+        run: make setup
+      - run: make check
+
+  # Its own job, needing nothing, so that the schedule stays on even while a check fails.
+  keepalive:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write # to keep the schedule on
+    steps:
+      - name: Keep the schedule on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable profile.yml --repo "$GITHUB_REPOSITORY"
+
+  redraw:
+    needs: check
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write # to commit the register
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - name: Bring the register up to date
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: make fetch profile
+      - name: Commit, if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "The register is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Bring the register up to date"
+          git push
+      - name: Fail if a repository waits for its line
+        run: make waiting

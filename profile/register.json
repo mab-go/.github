@@ -1,0 +1,92 @@
+{
+  "org": "mab-go",
+  "sheets": [
+    {
+      "number": 1,
+      "id": 119545150,
+      "name": "nmea",
+      "for": "Parses NMEA 0183 sentences: checks their checksums, reads typed fields, and decodes the GPGGA, GPGLL, GPGSA, and GPVTG types into Go values.",
+      "description": "A Go library for parsing NMEA 0183 sentences. Verify checksums, extract typed fields, and decode sentence types into structured Go values.",
+      "started": "2018-01-30",
+      "branch": "main",
+      "lines": 4195
+    },
+    {
+      "number": 2,
+      "id": 137528195,
+      "name": "opt",
+      "for": "Optional types for Go, from 2018.",
+      "description": "Optional types for Go (golang)",
+      "started": "2018-06-15",
+      "branch": "master",
+      "archived": true,
+      "lines": 2267
+    },
+    {
+      "number": 3,
+      "id": 1188978382,
+      "name": "xmind-mcp",
+      "for": "An unofficial MCP server that lets AI clients read and edit XMind mind maps on disk, and refuses a save it can't make safely.",
+      "description": "An unofficial MCP server for reading and writing local XMind mind map files. Exposes 27 tools that let any MCP-compatible AI client create, navigate, and edit XMind files directly on disk.",
+      "started": "2026-03-22",
+      "branch": "main",
+      "release": "v0.2.1",
+      "lines": 19306
+    },
+    {
+      "number": 4,
+      "id": 1197899875,
+      "name": "sheets-mcp",
+      "for": "An unofficial MCP server that gives AI clients read and write access to Google Sheets, answering in TOON to cut the tokens a model reads.",
+      "description": "An unofficial MCP server for Google Sheets. Exposes 7 tools that let any MCP-compatible AI client find, read, look up, and write spreadsheet data via the Google Sheets API.",
+      "started": "2026-04-01",
+      "branch": "main",
+      "release": "v0.1.3",
+      "lines": 4619
+    },
+    {
+      "number": 5,
+      "id": 1215515667,
+      "name": "golem",
+      "for": "An experiment in which an AI plays Minecraft as a co-op survival partner: an agent that perceives, thinks, acts, and remembers.",
+      "description": "An autonomous AI agent (powered by Claude) that plays Minecraft as a genuine co-op survival partner",
+      "started": "2026-04-20",
+      "branch": "main",
+      "release": "v0.2.0",
+      "lines": 26952
+    },
+    {
+      "number": 6,
+      "id": 1238263218,
+      "name": "trello-mcp",
+      "for": "An unofficial MCP server that gives AI clients access to Trello boards, lists, and cards, so that an agent can keep a board up to date.",
+      "description": "An unofficial MCP server for Trello. Exposes 21 tools that let any MCP-compatible AI client manage boards, lists, cards, labels, and checklists via the Trello API.",
+      "started": "2026-05-14",
+      "branch": "main",
+      "release": "v0.1.4",
+      "lines": 10056
+    },
+    {
+      "number": 7,
+      "id": 1247649967,
+      "name": "logging",
+      "for": "Structured logging on the standard library's slog, with typed events that give each kind of record a stable name to filter on, and no dependencies.",
+      "description": "Structured logging on Go's slog, with first-class typed Events for stable, filterable record identifiers. Zero deps.",
+      "started": "2026-05-23",
+      "branch": "main",
+      "release": "v0.2.0",
+      "lines": 2032
+    },
+    {
+      "number": 8,
+      "id": 1495839388,
+      "name": "pinax",
+      "for": "Draws a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block.",
+      "description": "Draw a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block. Speak the idea. Sign the sheet.",
+      "started": "2026-12-14",
+      "branch": "main",
+      "release": "v0.1.0",
+      "lines": 2956
+    }
+  ]
+}
