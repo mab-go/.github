@@ -20,7 +20,7 @@ given once and never reused.
 | 05 | [golem](https://github.com/mab-go/golem) | An experiment in which an AI plays Minecraft as a co-op survival partner: an agent that perceives, thinks, acts, and remembers. | [v0.2.0](https://github.com/mab-go/golem/releases/tag/v0.2.0) | 26,952 |
 | 06 | [trello-mcp](https://github.com/mab-go/trello-mcp) | An unofficial MCP server that gives AI clients access to Trello boards, lists, and cards, so that an agent can keep a board up to date. | [v0.1.4](https://github.com/mab-go/trello-mcp/releases/tag/v0.1.4) | 10,056 |
 | 07 | [logging](https://github.com/mab-go/logging) | Structured logging on the standard library's slog, with typed events that give each kind of record a stable name to filter on, and no dependencies. | [v0.2.0](https://github.com/mab-go/logging/releases/tag/v0.2.0) | 2,032 |
-| 08 | [pinax](https://github.com/mab-go/pinax) | Draws a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block. | [v0.1.0](https://github.com/mab-go/pinax/releases/tag/v0.1.0) | 2,956 |
+| 08 | [pinax](https://github.com/mab-go/pinax) | Draws a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block. | [v0.1.1](https://github.com/mab-go/pinax/releases/tag/v0.1.1) | 3,022 |
 <!-- end register -->
 
 Lines of Go count every line of every `.go` file on the default branch, tests included,

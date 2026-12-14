@@ -85,8 +85,8 @@
       "description": "Draw a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block. Speak the idea. Sign the sheet.",
       "started": "2026-12-14",
       "branch": "main",
-      "release": "v0.1.0",
-      "lines": 2956
+      "release": "v0.1.1",
+      "lines": 3022
     }
   ]
 }
