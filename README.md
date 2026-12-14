@@ -2,95 +2,56 @@
 
 Go packages and tools, built when a good one didn't exist yet.
 
-The org name is a Go import path workaround (`github.com/matthewaburton/...` is
-a lot of characters), but the work here is real.
+The org name is a Go import path workaround (`github.com/matthewaburton/...` is a lot of
+characters), but the work here is real.
 
----
+## The register
 
-## Repositories
+Each repository is a sheet, numbered in the order it joined the register. A number is
+given once and never reused.
 
-<table>
-  <thead>
-    <tr>
-      <th>Repo</th>
-      <th>CI</th>
-      <th>Last Commit</th>
-      <th>License</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/xmind-mcp">xmind-mcp</a><br><br>
-        <em>Unofficial MCP server for reading and writing XMind mind map files</em>
-      </td>
-      <td><a href="https://github.com/mab-go/xmind-mcp/actions"><img src="https://img.shields.io/github/check-runs/mab-go/xmind-mcp/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/xmind-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/xmind-mcp?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/xmind-mcp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/xmind-mcp?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/sheets-mcp">sheets-mcp</a><br><br>
-        <em>Unofficial MCP server for Google Sheets; responses optimized using TOON (Token-Oriented Object Notation)</em>
-      </td>
-      <td><a href="https://github.com/mab-go/sheets-mcp/actions"><img src="https://img.shields.io/github/check-runs/mab-go/sheets-mcp/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/sheets-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/sheets-mcp?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/sheets-mcp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/sheets-mcp?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/trello-mcp">trello-mcp</a><br><br>
-        <em>Unofficial MCP server for Trello (a web-based, kanban-style list-making app from Atlassian)</em>
-      </td>
-      <td><a href="https://github.com/mab-go/trello-mcp/actions"><img src="https://img.shields.io/github/check-runs/mab-go/trello-mcp/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/trello-mcp/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/trello-mcp?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/trello-mcp/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/trello-mcp?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/golem">golem</a><br><br>
-        <em>Autonomous AI agent (powered by Claude) that plays Minecraft as a genuine co-op survival partner</em>
-      </td>
-      <td><a href="https://github.com/mab-go/golem/actions"><img src="https://img.shields.io/github/check-runs/mab-go/golem/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/golem/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/golem?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/golem/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/golem?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/logging">logging</a><br><br>
-        <em>Structured logging built on Go's slog, with typed events for stable, filterable record identifiers (zero dependencies)</em>
-      </td>
-      <td><a href="https://github.com/mab-go/logging/actions"><img src="https://img.shields.io/github/check-runs/mab-go/logging/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/logging/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/logging?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/logging/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/logging?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/nmea">nmea</a><br><br>
-        <em>Toolkit for working with NMEA data streams (in progress)</em>
-      </td>
-      <td><a href="https://github.com/mab-go/nmea/actions"><img src="https://img.shields.io/github/check-runs/mab-go/nmea/main?style=flat&labelColor=555555&label=checks" alt="Build Status" /></a></td>
-      <td><a href="https://github.com/mab-go/nmea/commits/main"><img src="https://img.shields.io/github/last-commit/mab-go/nmea?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/nmea/blob/main/LICENSE"><img src="https://img.shields.io/github/license/mab-go/nmea?style=flat" alt="License" /></a></td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/mab-go/opt">opt</a><br><br>
-        <em>Optional types for Go (archived)</em>
-      </td>
-      <td>—</td>
-      <td><a href="https://github.com/mab-go/opt/commits/master"><img src="https://img.shields.io/badge/last_commit-archived-white?style=flat" alt="Last Commit" /></a></td>
-      <td><a href="https://github.com/mab-go/opt/blob/master/LICENSE"><img src="https://img.shields.io/github/license/mab-go/opt?style=flat" alt="License" /></a></td>
-    </tr>
-  </tbody>
-</table>
+<!-- begin register: written by cmd/profile from register.json -->
+| Sheet | Repository | For | Release | Lines of Go |
+| ---: | --- | --- | --- | ---: |
+| 01 | [nmea](https://github.com/mab-go/nmea) | Parses NMEA 0183 sentences: checks their checksums, reads typed fields, and decodes the GPGGA, GPGLL, GPGSA, and GPVTG types into Go values. | none yet | 4,195 |
+| 02 | [opt](https://github.com/mab-go/opt) | Optional types for Go, from 2018. | archived | 2,267 |
+| 03 | [xmind-mcp](https://github.com/mab-go/xmind-mcp) | An unofficial MCP server that lets AI clients read and edit XMind mind maps on disk, and refuses a save it can't make safely. | [v0.2.1](https://github.com/mab-go/xmind-mcp/releases/tag/v0.2.1) | 19,306 |
+| 04 | [sheets-mcp](https://github.com/mab-go/sheets-mcp) | An unofficial MCP server that gives AI clients read and write access to Google Sheets, answering in TOON to cut the tokens a model reads. | [v0.1.3](https://github.com/mab-go/sheets-mcp/releases/tag/v0.1.3) | 4,619 |
+| 05 | [golem](https://github.com/mab-go/golem) | An experiment in which an AI plays Minecraft as a co-op survival partner: an agent that perceives, thinks, acts, and remembers. | [v0.2.0](https://github.com/mab-go/golem/releases/tag/v0.2.0) | 26,952 |
+| 06 | [trello-mcp](https://github.com/mab-go/trello-mcp) | An unofficial MCP server that gives AI clients access to Trello boards, lists, and cards, so that an agent can keep a board up to date. | [v0.1.4](https://github.com/mab-go/trello-mcp/releases/tag/v0.1.4) | 10,056 |
+| 07 | [logging](https://github.com/mab-go/logging) | Structured logging on the standard library's slog, with typed events that give each kind of record a stable name to filter on, and no dependencies. | [v0.2.0](https://github.com/mab-go/logging/releases/tag/v0.2.0) | 2,032 |
+| 08 | [pinax](https://github.com/mab-go/pinax) | Draws a repository's banner, social preview, and mark as SVG, on a drafting sheet with a title block. | [v0.1.0](https://github.com/mab-go/pinax/releases/tag/v0.1.0) | 2,956 |
+<!-- end register -->
 
----
+Lines of Go count every line of every `.go` file on the default branch, tests included,
+leaving out `vendor` and `testdata` directories.
+Callimachus's *Pinakes* (the plural of *pinax*, a tablet), the lists of the authors and
+works in the Library of Alexandria, gave a work's length in lines; this register keeps the
+habit.
 
-## What's Next
+## What's next
 
-- Fixes and enhancements to [`golem`](https://github.com/mab-go/golem) 
-- Enhancements to [`xmind-mcp`](https://github.com/mab-go/xmind-mcp) and
-  [`sheets-mcp`](https://github.com/mab-go/sheets-mcp)
-- Finishing the [NMEA Toolkit](https://github.com/mab-go/nmea)
-- More MCP servers (as needed)
+The work now is on three projects, none public yet, so none has a sheet in the
+register:
+
+- **Kerando**, a way to build Go services in which every outside need of a use case is
+  one named function, taught to coding agents as a skill, with tools that check the
+  shape holds.
+- **Mundology**, in which a coding agent interviews the developer about the business
+  before the application is built, and records what it learns as a graph of the business
+  that a person confirms.
+- **Proxenos**, which bridges MCP and the [Agent Client Protocol](https://agentclientprotocol.com)
+  (ACP), so that one AI coding agent can consult another as a peer, for second opinions,
+  reviews, and design questions.
+
+Kerando and Mundology are described at [mattburton.dev](https://mattburton.dev/notes/).
+
+## How this page is kept
+
+Each day, a workflow in [this repository](https://github.com/mab-go/.github) brings
+`profile/register.json` up to date from GitHub and rewrites the register above. It
+commits only when something has changed. Everything else on this page is written by
+hand, as is each repository's line on what it is for; a new repository appears in the
+register once its line is written, and until then the daily run fails as a reminder.
+
+<sub>[Matt Burton](https://github.com/matthewaburton) · [mattburton.dev](https://mattburton.dev/)</sub>
