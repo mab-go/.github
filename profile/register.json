@@ -5,11 +5,13 @@
       "number": 1,
       "id": 119545150,
       "name": "nmea",
-      "for": "Parses NMEA 0183 sentences: checks their checksums, reads typed fields, and decodes the GPGGA, GPGLL, GPGSA, and GPVTG types into Go values.",
-      "description": "A Go library for parsing NMEA 0183 sentences. Verify checksums, extract typed fields, and decode sentence types into structured Go values.",
+      "for": "Parses the NMEA 0183 sentences that GPS receivers send: checks their checksums and decodes the six sent by default (GGA, GLL, GSA, GSV, RMC, and VTG) into typed Go values.",
+      "description": "A Go library for parsing NMEA 0183 sentences (GGA, GLL, GSA, GSV, RMC, VTG) into typed Go values. Feature-complete and frozen at v1.0.0.",
       "started": "2018-01-30",
       "branch": "main",
-      "lines": 4195
+      "release": "v1.0.0",
+      "archived": true,
+      "lines": 8802
     },
     {
       "number": 2,

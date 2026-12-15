@@ -13,7 +13,7 @@ given once and never reused.
 <!-- begin register: written by cmd/profile from register.json -->
 | Sheet | Repository | For | Release | Lines of Go |
 | ---: | --- | --- | --- | ---: |
-| 01 | [nmea](https://github.com/mab-go/nmea) | Parses NMEA 0183 sentences: checks their checksums, reads typed fields, and decodes the GPGGA, GPGLL, GPGSA, and GPVTG types into Go values. | none yet | 4,195 |
+| 01 | [nmea](https://github.com/mab-go/nmea) | Parses the NMEA 0183 sentences that GPS receivers send: checks their checksums and decodes the six sent by default (GGA, GLL, GSA, GSV, RMC, and VTG) into typed Go values. | archived at [v1.0.0](https://github.com/mab-go/nmea/releases/tag/v1.0.0) | 8,802 |
 | 02 | [opt](https://github.com/mab-go/opt) | Optional types for Go, from 2018. | archived | 2,267 |
 | 03 | [xmind-mcp](https://github.com/mab-go/xmind-mcp) | An unofficial MCP server that lets AI clients read and edit XMind mind maps on disk, and refuses a save it can't make safely. | [v0.2.1](https://github.com/mab-go/xmind-mcp/releases/tag/v0.2.1) | 19,306 |
 | 04 | [sheets-mcp](https://github.com/mab-go/sheets-mcp) | An unofficial MCP server that gives AI clients read and write access to Google Sheets, answering in TOON to cut the tokens a model reads. | [v0.1.3](https://github.com/mab-go/sheets-mcp/releases/tag/v0.1.3) | 4,619 |

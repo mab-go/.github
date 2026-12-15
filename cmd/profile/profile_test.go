@@ -102,6 +102,22 @@ func TestRegisterSectionLinksToTheRegistersOrgAndEscapesTags(t *testing.T) {
 	}
 }
 
+func TestAnArchivedSheetKeepsItsLastRelease(t *testing.T) {
+	got := registerSection("mab-go", []register.Sheet{
+		{Number: 1, ID: 1, Name: "done", For: "Finished.", Release: "v1.0.0", Archived: true, Lines: 8802},
+		{Number: 2, ID: 2, Name: "left", For: "Left off.", Archived: true, Lines: 12},
+	})
+	for _, want := range []string{
+		"| 01 | [done](https://github.com/mab-go/done) | Finished. | " +
+			"archived at [v1.0.0](https://github.com/mab-go/done/releases/tag/v1.0.0) | 8,802 |\n",
+		"| 02 | [left](https://github.com/mab-go/left) | Left off. | archived | 12 |\n",
+	} {
+		if !strings.Contains(got, want) {
+			t.Errorf("register lacks %q:\n%s", want, got)
+		}
+	}
+}
+
 func TestRunWritesThenChecksThroughALink(t *testing.T) {
 	dir := t.TempDir()
 	if err := os.Mkdir(filepath.Join(dir, "profile"), 0o755); err != nil {

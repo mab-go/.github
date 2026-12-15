@@ -71,12 +71,16 @@ func registerSection(org string, sheets []register.Sheet) string {
 			continue
 		}
 		repo := "https://github.com/" + org + "/" + s.Name
+		// An archived repository can make no new release, so its latest is its last.
 		release := "none yet"
+		if s.Release != "" {
+			release = fmt.Sprintf("[%s](%s/releases/tag/%s)", tag.Replace(s.Release), repo, url.PathEscape(s.Release))
+		}
 		switch {
+		case s.Archived && s.Release != "":
+			release = "archived at " + release
 		case s.Archived:
 			release = "archived"
-		case s.Release != "":
-			release = fmt.Sprintf("[%s](%s/releases/tag/%s)", tag.Replace(s.Release), repo, url.PathEscape(s.Release))
 		}
 		fmt.Fprintf(&b, "| %02d | [%s](%s) | %s | %s | %s |\n",
 			s.Number, s.Name, repo, cell(s.For), release, thousands(s.Lines))
